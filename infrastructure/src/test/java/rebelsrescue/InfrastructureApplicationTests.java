@@ -1,10 +1,10 @@
-package rebelsrescue.domain;
+package rebelsrescue;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class DomainApplicationTests {
+class InfrastructureApplicationTests {
 
     @Test
     void contextLoads() {

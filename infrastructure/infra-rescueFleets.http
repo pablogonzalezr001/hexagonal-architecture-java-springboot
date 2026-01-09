@@ -1,0 +1,7 @@
+
+# Assamble a list of rescue fleets
+POST localhost:1977/rescue-fleets
+Content-Type: application/json
+{
+  "numberOfPassengers": 800
+}
